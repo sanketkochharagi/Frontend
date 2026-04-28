@@ -1,0 +1,22 @@
+.main-box{
+  height: 300px;
+  width: px;
+  border: 5px solid rgba(11, 169, 209, 0.774);
+  text-align: center ;
+  margin-left: px;
+  border-radius: 17px;
+  padding-top: 50px;
+  background-image:  url();
+}
+.img-style{
+  height: 200px;
+  width: 200px;
+}
+.home-container{
+
+    margin-left: 60px;
+}
+.button{
+
+    background-color: aqua;
+}
